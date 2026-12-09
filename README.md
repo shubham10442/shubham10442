@@ -18,21 +18,21 @@
 ---
 
 ### About Me
-- Building AI-powered learning tools (**Taau-Ai**, **Study.3**) and accessibility apps (**Hearing-Aid**).
-- Focused on JavaScript, web development, and practical AI integrations.
-- Open to collaborating on open-source web and AI projects.
-
----
+- 🎓 B.Tech CSE undergrad at **Lovely Professional University** (2026–2030).
+- 🛠️ Currently building **EchoSight**, a DIY wearable smart glasses prototype (ESP32 + OLED + live speech-to-text captions) for people with hearing impairments, along with student tools like **Taau-Ai** and **Study Buddy**.
+- ☁️ Diving into **Cloud Computing, DevOps** (Linux CLI, CI/CD, Kubernetes), and **Open Source** with an eye on future GSoC contributions.
+- 🤝 Open to collaborating on assistive tech, practical web apps, and beginner-friendly open-source repositories.
 
 ### Tech Stack
-<!-- Remove or add badges based on what you actually use -->
 <p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino_/_ESP32-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
 ---
