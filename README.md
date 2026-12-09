@@ -85,3 +85,8 @@
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubham10442&theme=tokyo-night&hide_border=true" />
 </div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham10442/shubham10442/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shubham10442/shubham10442/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/shubham10442/shubham10442/output/github-contribution-grid-snake.svg">
+</picture>
